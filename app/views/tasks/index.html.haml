@@ -2,6 +2,8 @@
 
 %ul
   - @tasks.each do |task|
-    %li= task.title
+    %li
+    = link_to task.title, task_path(task)
+  
 
 =link_to 'ホーム画面に戻る' , root_path
